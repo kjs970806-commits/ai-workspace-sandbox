@@ -1,7 +1,7 @@
 def greet(name):
     """Return a greeting for the given name.
 
-    Recieves a name and returns a friendly greeting string.
+    Receives a name and returns a friendly greeting string.
     """
     if not name:
         return "Hello, stranger!"

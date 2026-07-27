@@ -10,7 +10,11 @@ A small sandbox project for practicing Git and GitHub workflows.
 
 ## Scripts
 
-- `hello.py` — prints a friendly greeting.
+- `hello.py` — prints a friendly greeting. Run it with:
+
+  ```bash
+  python hello.py
+  ```
 
 ## Testing
 
